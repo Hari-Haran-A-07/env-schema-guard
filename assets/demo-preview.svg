@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="370" viewBox="0 0 880 370" role="img" aria-label="env-schema-guard terminal preview">
+  <rect width="880" height="370" rx="14" fill="#0d1117"/>
+  <rect x="1" y="1" width="878" height="368" rx="13" fill="none" stroke="#30363d" stroke-width="2"/>
+  <rect width="880" height="38" rx="14" fill="#161b22"/>
+  <circle cx="24" cy="19" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="19" r="6" fill="#27c93f"/>
+  <text x="440" y="24" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">env-schema-guard — fail-fast startup validation</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5">
+    <text x="24" y="72" fill="#58a6ff">$ node dist/server.js</text>
+    <text x="24" y="102" fill="#f85149" font-weight="700">EnvValidationError: Environment validation failed (4 issues):</text>
+    <text x="24" y="130" fill="#8b949e">+--------------+---------+-------------------+-------------------------------------------------+</text>
+    <text x="24" y="152" fill="#e6edf3" font-weight="700">| KEY          | STATUS  | RECEIVED          | REASON                                          |</text>
+    <text x="24" y="174" fill="#8b949e">+--------------+---------+-------------------+-------------------------------------------------+</text>
+    <text x="24" y="196" fill="#ffa657">| DATABASE_URL | MISSING | (unset)           | Expected URL (postgres:, postgresql:)           |</text>
+    <text x="24" y="218" fill="#ffa657">| JWT_SECRET   | INVALID | "***" (8 chars)   | Expected length &gt;= 32 (got 8)                   |</text>
+    <text x="24" y="240" fill="#ffa657">| PORT         | INVALID | "99999"           | Expected an integer port between 1 and 65535    |</text>
+    <text x="24" y="262" fill="#ffa657">| USE_CACHE    | INVALID | "maybe"           | Expected boolean (true/false/1/0/yes/no/on/off) |</text>
+    <text x="24" y="284" fill="#8b949e">+--------------+---------+-------------------+-------------------------------------------------+</text>
+    <text x="24" y="324" fill="#7ee787">$ npx env-schema-guard --env .env --schema env.schema.json</text>
+    <text x="24" y="346" fill="#3fb950" font-weight="700">OK: Validated 5 environment variable(s).</text>
+  </g>
+</svg>
